@@ -361,7 +361,7 @@ export default function LandingPage() {
 
         <div className="mb-6 flex gap-4">
           <Link href="/shop-floor">
-            <Button className="gap-2">
+            <Button className="gap-2 bg-green-800 hover:bg-green-900 text-white">
               View Shop Floor Operations
               <ArrowRight className="w-4 h-4" />
             </Button>
